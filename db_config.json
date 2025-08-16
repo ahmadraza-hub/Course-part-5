@@ -1,0 +1,6 @@
+{
+    "DRIVER": "{ODBC Driver 17 for SQL Server}",
+    "SERVER": "DELL\\SQLEXPRESS",
+    "DATABASE": "employee",
+    "Trusted_Connection": "yes"
+}
